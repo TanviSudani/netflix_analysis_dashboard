@@ -1,0 +1,7 @@
+{
+"database" : "netflixdb", 
+"user" : "postgres", 
+"password" : "root", 
+"host" : "Localhost", 
+"port" : 5433
+}
